@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="164" viewBox="0 0 1000 164" font-family="Arial,sans-serif">
+<title>Repository files · documentation only</title>
+<rect width="1000" height="164" fill="#172c35"/>
+<path d="M44 57V38h65l16 19h66v70H44Z" fill="#85d9bb"/>
+<path d="M44 127l13-57h149l-15 57Z" fill="#cff2ce"/>
+<path d="M223 83h57m0-36v70m0-70h42m-42 70h42" fill="none" stroke="#85d9bb" stroke-width="4"/>
+<g fill="#f7f3df" font-size="31" font-weight="bold"><text x="346" y="57">README.md</text><text x="346" y="127">contents-flow.svg</text></g>
+<path d="M678 28v108" stroke="#48646c"/>
+<text x="727" y="80" fill="#85d9bb" font-size="38" font-weight="bold">02 files</text>
+<text x="728" y="116" fill="#f7f3df" font-size="23">Documentation</text>
+</svg>
